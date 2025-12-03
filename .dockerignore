@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+venv/
+.venv/
+.git/
+node_modules/
+*.log
+# Keep the SQLite DB in the image since requirement asks for internal DB
+# library.db

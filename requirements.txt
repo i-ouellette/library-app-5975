@@ -1,0 +1,6 @@
+Flask==2.3.3
+pytest==7.4.2
+# E2E testing dependencies
+playwright==1.44.0
+pytest-playwright==0.7.1
+requests==2.31.0
